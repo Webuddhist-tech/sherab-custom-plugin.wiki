@@ -95,3 +95,6 @@ Build the Docker image with your custom edX platform repository and version:
 Finally, start Tutor in detached mode:
 
 `tutor dev start -d`
+
+## Possible Errors:
+if you get npm socket timeput error, increase the npm timeput setting in the docker file
