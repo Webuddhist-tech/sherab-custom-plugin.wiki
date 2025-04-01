@@ -35,7 +35,7 @@ Inside the requirements directory, create a file called private.txt with the fol
 This tells Tutor to install your custom plugin in editable mode.
 
 ## 6. Configure Tutor Plugins
-In the tutor-plugins directory, create a file called configuration_plugins.yml with the following content:
+In your root dir (Library/Applcation Support), check for a dir called tutur-plugins (create it if it's not there `mkdir tutur-plugins`). In the tutor-plugins directory, create a file called configuration_plugins.yml with the following content:
 
 `name: configuration_plugin`
 `version: 0.0.1`
