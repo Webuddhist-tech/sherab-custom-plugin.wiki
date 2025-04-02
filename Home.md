@@ -65,33 +65,44 @@ In your root dir (Library/Applcation Support), check for a dir called tutur-plug
 
 Tip: Ensure that quotes and special characters are formatted correctly.
 
-## 7. Set the Theme
+## 7. Enable the plugin 
+a. `tutor plugins enable configuration_plugin`
+
+b.  `tutor config save`
+
+**Note:** 
+Check if the plugin is enabled 
+
+`tutor plugins list`
+
+
+## 8. Set the Theme
 Set your custom theme by running:
 
 `tutor dev do settheme <theme_name>`
 
 Replace <theme_name> with the name of the theme you wish to use.
 
-## 8. Run LMS Migrations
+## 9. Run LMS Migrations
 Execute the following command to run LMS database migrations:
 
 `tutor dev run lms ./manage.py lms migrate`
 
-## 9. Stop the Tutor Environment
+## 10. Stop the Tutor Environment
 If Tutor is running, stop it using:
 `tutor dev stop`
-## 10. Append Extra Pip Requirements for the Custom Plugin
+## 11. Append Extra Pip Requirements for the Custom Plugin
 Append the custom plugin repository URL to Tutor's extra pip requirements:
 
 `tutor config save --append OPENEDX_EXTRA_PIP_REQUIREMENTS=git+https://github.com/OpenPecha/sherab-custom-plugin.git`
-## 11. Build the Open edX Docker Images
+## 12. Build the Open edX Docker Images
 Build the Docker image with your custom edX platform repository and version:
 
 `tutor images build openedx \`
     `--build-arg EDX_PLATFORM_REPOSITORY=https://github.com/Sherab-1/edx-platform.git \`
     `--build-arg EDX_PLATFORM_VERSION=sherab-development \`
     `--no-cache`
-## 12. Start the Tutor Environment
+## 13. Start the Tutor Environment
 Finally, start Tutor in detached mode:
 
 `tutor dev start -d`
