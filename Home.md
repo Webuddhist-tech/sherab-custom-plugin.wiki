@@ -109,3 +109,5 @@ Finally, start Tutor in detached mode:
 
 ## Possible Errors:
 if you get npm socket timeput error, increase the npm timeout setting in the docker file
+
+`RUN npm config set fetch-timeout 120000 && npm config set fetch-retry-maxtimeout 120000`
