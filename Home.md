@@ -19,9 +19,9 @@ Start the Tutor development environment:
 
 **Note:** Once you launch the tutor,  A directory will be created on your system root. for macOS, the path is `Library/Application Support/tutor`
 ## 3. Clone Custom Plugins into Build/Requirements
-Inside tutor, Navigate to the `env/build/requirements` directory and clone your custom plugins repository
+Inside tutor, Navigate to the `env/build/openedx/requirements` directory and clone your custom plugins repository
 
-`cd env/build/requirements`
+`cd env/build/openedx/requirements`
 
 ## 4. Clone Frontend Themes into Build/Themes
 Navigate to the env/build/themes directory and clone your frontend themes repository:
