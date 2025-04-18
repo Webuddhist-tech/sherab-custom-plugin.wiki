@@ -94,7 +94,7 @@ If Tutor is running, stop it using:
 ## 11. Append Extra Pip Requirements for the Custom Plugin
 Append the custom plugin repository URL to Tutor's extra pip requirements:
 
-`tutor config save --append OPENEDX_EXTRA_PIP_REQUIREMENTS=git+https://github.com/OpenPecha/sherab-custom-plugin.git`
+`tutor config save --append OPENEDX_EXTRA_PIP_REQUIREMENTS=git+https://github.com/Esukhia/sherab-custom-plugin.git`
 ## 12. Build the Open edX Docker Images
 Build the Docker image with your custom edX platform repository and version:
 
